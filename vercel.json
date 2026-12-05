@@ -1,0 +1,33 @@
+{
+  "buildCommand": "",
+  "installCommand": "",
+  "framework": null,
+  "functions": {
+    "api/rpc.js": {
+      "maxDuration": 20
+    },
+    "api/stats.js": {
+      "maxDuration": 30
+    },
+    "api/fee.js": {
+      "maxDuration": 5
+    },
+    "api/crank.js": {
+      "maxDuration": 60
+    },
+    "api/basket.js": {
+      "maxDuration": 40
+    }
+  },
+  "headers": [
+    {
+      "source": "/config.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}

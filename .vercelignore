@@ -1,0 +1,9 @@
+# The deploy is the static site + the bundles in api/. Source, tests and tooling stay out.
+node_modules
+src
+test
+scripts
+package-lock.json
+.github
+.env*
+API.md
