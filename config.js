@@ -1,1 +1,1 @@
-window.QINDEX_CFG={NAME:"QUANTUM INDEX",TICKER:"QINDEX",CA:"",CHAIN:"solana",PAD:"pump.fun",X:"",BUY:"",CHART:""};
+window.QINDEX_CFG={NAME:"QUANTUM INDEX",TICKER:"QINDEX",CA:"2skfYL74qZq3foD5uA3oyk51zU1oYmAz8PPdCx9Tpump",CHAIN:"solana",PAD:"pump.fun",X:"https://x.com/usequantumindex",BUY:"https://pump.fun/coin/2skfYL74qZq3foD5uA3oyk51zU1oYmAz8PPdCx9Tpump",CHART:"https://gmgn.ai/sol/token/2skfYL74qZq3foD5uA3oyk51zU1oYmAz8PPdCx9Tpump"};
